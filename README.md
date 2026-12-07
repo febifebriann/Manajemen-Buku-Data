@@ -62,15 +62,18 @@ javac BukuApp.java
 java BukuApp
 ```
 ## Screenshot
+Screenshot
 
-### 1. Tampilan Utama
-![Tampilan Utama](screenshots/tampilan-utama.jpeg)
+1. Tampilan Utama
 
-### 2. Form Tambah Buku
-![Tambah Buku](screenshots/form-tambah-buku.jpeg)
+"Tampilan Utama" (tampilan-utama.jpeg)
 
-### 3. Data Buku
-![Data Buku](screenshots/form-hapus-buku.jpeg)
+2. Form Tambah Buku
 
+"Form Tambah Buku" (form-tambah-buku.jpeg)
+
+3. Form Hapus Buku
+
+"Form Hapus Buku" (form-hapus-buku.jpeg)
 ### Tampilan Setelah Tambah Data / Pencarian
 ![Tampilan Data](screenshots/tampilan-data.png)
