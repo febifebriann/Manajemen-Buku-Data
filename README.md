@@ -61,11 +61,16 @@ Data buku yang ditambahkan akan disimpan secara otomatis ke dalam file "buku.csv
 javac BukuApp.java
 java BukuApp
 ```
-
 ## Screenshot
 
-### Tampilan Utama
-![Tampilan Utama](screenshots/tampilan-utama.png)
+### 1. Tampilan Utama
+![Tampilan Utama](screenshots/tampilan-utama.jpeg)
+
+### 2. Form Tambah Buku
+![Tambah Buku](screenshots/form-tambah-buku.jpeg)
+
+### 3. Data Buku
+![Data Buku](screenshots/form-hapus-buku.jpeg)
 
 ### Tampilan Setelah Tambah Data / Pencarian
 ![Tampilan Data](screenshots/tampilan-data.png)
